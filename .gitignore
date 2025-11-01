@@ -1,0 +1,26 @@
+# Composer
+/vendor/
+composer.lock
+
+# Generated AGENTS.md files
+**/AGENTS.md
+!AGENTS.md
+
+# PHP
+*.log
+*.cache
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+tests/*.log
+tests/*.cache

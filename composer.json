@@ -1,0 +1,17 @@
+{
+    "name": "tuned-php/generate-agents-md",
+    "description": "A script to automatically generate AGENTS.md files for Laravel projects.",
+    "type": "project",
+    "require": {
+        "php": "^8.0",
+        "phpdocumentor/reflection-docblock": "^5.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "TunedPhp\\": "src/"
+        }
+    },
+    "scripts": {
+        "generate-agents": "php generate_agents_md.php"
+    }
+}
